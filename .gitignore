@@ -1,0 +1,62 @@
+# ── Kiro IDE ──────────────────────────────────────────────────────────────────
+.kiro/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+secrets.py
+secrets.json
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/*.log
+logs/*.txt
+# keep the placeholder
+!logs/.gitkeep
+
+# ── ML models (large binary files — download separately) ─────────────────────
+assets/models/*.onnx
+assets/models/*.pt
+assets/models/*.pth
+assets/models/*.pb
+assets/models/*.tflite
+assets/models/*.bin
+# keep the README so the directory is tracked
+!assets/models/README.md
+
+# ── Test / coverage artefacts ─────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ── OS artefacts ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
